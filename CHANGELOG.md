@@ -1,5 +1,11 @@
 # Release notes
 
+ 
+## 0.30.0
+
+- The app now checks N3rdmade/RustyFences directly for updates and opens release notes here.
+- Version 0.29 can upgrade through its existing update channel. Older versions need a manual installation.
+
 ## 0.29.0
 
 - Added automatic downloads and installation on exit, with an option to restart immediately.
